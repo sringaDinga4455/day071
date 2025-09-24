@@ -1,0 +1,20 @@
+.corner {
+    padding: 20px; /* container padding */
+    position: relative; /* establish positioning context for child squares */
+    width: fit-content;
+}
+
+.red {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+}
+
+.blue {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position: absolute; 
+    top: 0;
+    left: 0;
+}
